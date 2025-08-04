@@ -32,7 +32,7 @@ export function Navigation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-          <div className="flex items-center gap-4">
+          <div className="flex items-center">
             <div className="w-12 h-12 flex items-center justify-center">
               <img 
                 src={logoImage} 
@@ -40,7 +40,6 @@ export function Navigation() {
                 className="w-10 h-10 object-contain"
               />
             </div>
-            <div className="text-lg font-bold text-primary professional-text">المنسي اخوان</div>
           </div>
 
           {/* Desktop Navigation */}
