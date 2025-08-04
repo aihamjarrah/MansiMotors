@@ -28,7 +28,7 @@ export function Navigation() {
   };
 
   return (
-    <nav className="bg-transparent backdrop-blur-sm border-b border-white/20 shadow-lg fixed top-0 w-full z-50" dir="rtl">
+    <nav className="fixed top-0 w-full z-50" dir="rtl">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pl-[9px] pr-[9px] pt-[0px] pb-[0px]">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
