@@ -44,7 +44,7 @@ export function CarCard({ car, onViewDetails, onToggleFavorite }: CarCardProps) 
             <h3 className="text-xl font-black text-foreground">
               {car.brand} {car.model}
             </h3>
-            <p className="text-muted-foreground font-medium">{car.year}</p>
+            <p className="text-muted-foreground professional-text">{car.year}</p>
           </div>
           <div className="text-left">
             <div className="text-2xl font-black text-primary">
@@ -53,7 +53,7 @@ export function CarCard({ car, onViewDetails, onToggleFavorite }: CarCardProps) 
           </div>
         </div>
 
-        <div className="grid grid-cols-3 gap-4 mb-6 text-sm text-muted-foreground font-medium">
+        <div className="grid grid-cols-3 gap-4 mb-6 text-sm text-muted-foreground professional-text">
           <div className="text-center">
             <Construction className="w-4 h-4 mx-auto mb-1 text-gray-400" />
             <div>{formatMileage(car.mileage)} كم</div>

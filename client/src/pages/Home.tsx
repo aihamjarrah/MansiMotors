@@ -155,13 +155,13 @@ export default function Home() {
       {/* Hero Section */}
       <VideoBackground>
         <div id="home" className="text-center text-white px-4 max-w-4xl mx-auto">
-          <h1 className="text-5xl md:text-7xl font-black mb-6 leading-tight tracking-tight">
+          <h1 className="text-5xl md:text-7xl font-black mb-6 leading-tight tracking-tight text-white">
             المنسي اخوان لتجارة السيارات
           </h1>
-          <p className="text-xl md:text-3xl mb-8 text-primary font-semibold tracking-wide">
+          <p className="text-xl md:text-3xl mb-8 text-primary font-bold tracking-wide professional-text">
             Al-Mansi Brothers Car Trading
           </p>
-          <p className="text-lg md:text-xl mb-12 max-w-2xl mx-auto text-gray-100 font-medium">
+          <p className="text-lg md:text-xl mb-12 max-w-2xl mx-auto text-gray-100 professional-text">
             خبرة تمتد لعقود في تجارة السيارات الفاخرة والموثوقة
           </p>
 
@@ -322,7 +322,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-black text-foreground mb-4">خدماتنا</h2>
-            <p className="text-xl text-muted-foreground max-w-2xl mx-auto font-medium">
+            <p className="text-xl text-muted-foreground max-w-2xl mx-auto professional-text">
               نقدم مجموعة شاملة من الخدمات لضمان حصولكم على أفضل تجربة
             </p>
           </div>
@@ -333,7 +333,7 @@ export default function Home() {
                 <Car className="text-primary w-8 h-8" />
               </div>
               <h3 className="text-xl font-bold text-foreground mb-4">بيع السيارات</h3>
-              <p className="text-muted-foreground">
+              <p className="text-muted-foreground professional-text">
                 مجموعة واسعة من السيارات الجديدة والمستعملة بأفضل الأسعار وأعلى جودة
               </p>
             </div>
@@ -343,7 +343,7 @@ export default function Home() {
                 <ArrowUpDown className="text-primary w-8 h-8" />
               </div>
               <h3 className="text-xl font-bold text-foreground mb-4">استبدال السيارات</h3>
-              <p className="text-muted-foreground">
+              <p className="text-muted-foreground professional-text">
                 خدمة استبدال سيارتكم القديمة بأخرى جديدة مع تقييم عادل ومنافس
               </p>
             </div>
@@ -353,7 +353,7 @@ export default function Home() {
                 <DollarSign className="text-primary w-8 h-8" />
               </div>
               <h3 className="text-xl font-bold text-foreground mb-4">تمويل السيارات</h3>
-              <p className="text-muted-foreground">
+              <p className="text-muted-foreground professional-text">
                 حلول تمويل مرنة ومناسبة مع أفضل البنوك والجهات التمويلية في المملكة
               </p>
             </div>
@@ -363,7 +363,7 @@ export default function Home() {
                 <Shield className="text-primary w-8 h-8" />
               </div>
               <h3 className="text-xl font-bold text-foreground mb-4">ضمان شامل</h3>
-              <p className="text-muted-foreground">
+              <p className="text-muted-foreground professional-text">
                 ضمان شامل على جميع السيارات مع خدمة ما بعد البيع المتميزة
               </p>
             </div>
@@ -373,7 +373,7 @@ export default function Home() {
                 <Wrench className="text-primary w-8 h-8" />
               </div>
               <h3 className="text-xl font-bold text-foreground mb-4">صيانة وإصلاح</h3>
-              <p className="text-muted-foreground">
+              <p className="text-muted-foreground professional-text">
                 مركز صيانة متكامل مع فنيين معتمدين وقطع غيار أصلية
               </p>
             </div>
@@ -383,7 +383,7 @@ export default function Home() {
                 <Truck className="text-primary w-8 h-8" />
               </div>
               <h3 className="text-xl font-bold text-foreground mb-4">توصيل مجاني</h3>
-              <p className="text-muted-foreground">
+              <p className="text-muted-foreground professional-text">
                 خدمة توصيل السيارات مجاناً إلى باب منزلكم في جميع أنحاء المملكة
               </p>
             </div>

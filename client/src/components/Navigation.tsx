@@ -42,7 +42,7 @@ export function Navigation() {
                 className="w-10 h-10 object-contain"
               />
             </div>
-            <div className="text-lg font-bold text-primary">المنسي اخوان</div>
+            <div className="text-lg font-bold text-primary professional-text">المنسي اخوان</div>
           </div>
 
           {/* Desktop Navigation */}
