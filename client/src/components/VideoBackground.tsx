@@ -56,7 +56,7 @@ export function VideoBackground({ children }: VideoBackgroundProps) {
     : "/videos/hero-video.mp4";
 
   return (
-    <section className="relative h-screen flex items-center justify-center overflow-hidden">
+    <section className="relative h-screen flex items-start justify-center pt-20 overflow-hidden">
       {/* Video Background */}
       <video
         ref={videoRef}
