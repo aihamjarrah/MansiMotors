@@ -28,7 +28,7 @@ export function Navigation() {
   };
 
   return (
-    <nav className="bg-background border-b border-border shadow-sm sticky top-0 z-50" dir="rtl">
+    <nav className="bg-transparent backdrop-blur-sm border-b border-white/20 shadow-lg fixed top-0 w-full z-50" dir="rtl">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pl-[9px] pr-[9px] pt-[0px] pb-[0px]">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
@@ -48,17 +48,17 @@ export function Navigation() {
               <button
                 key={item.href}
                 onClick={() => scrollToSection(item.href)}
-                className="text-gray-700 hover:text-primary transition-colors"
+                className="text-white hover:text-[#9C9C93] transition-colors font-medium"
               >
                 {language === "ar" ? item.label : item.labelEn}
               </button>
             ))}
 
             <Button
-              variant="default"
+              variant="outline"
               size="sm"
               onClick={toggleLanguage}
-              className="ml-4"
+              className="ml-4 bg-transparent border-white text-white hover:bg-white hover:text-black"
             >
               {language === "ar" ? "English" : "العربية"}
             </Button>
@@ -67,7 +67,7 @@ export function Navigation() {
           {/* Mobile Menu */}
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
             <SheetTrigger asChild>
-              <Button variant="ghost" size="sm" className="md:hidden">
+              <Button variant="ghost" size="sm" className="md:hidden text-white hover:bg-white/20">
                 <Menu className="w-5 h-5" />
               </Button>
             </SheetTrigger>
