@@ -160,7 +160,7 @@ export default function Home() {
           <p className="text-xl md:text-3xl mb-8 font-bold tracking-wide professional-text text-shadow-lg transform transition-all duration-300 hover:scale-105 text-[#9C9C93]">
             Al-Mansi Brothers Car Trading
           </p>
-          <p className="text-lg md:text-xl mb-12 max-w-2xl mx-auto text-gray-100 professional-text">
+          <p className="text-lg md:text-xl mb-16 max-w-2xl mx-auto text-gray-100 professional-text">
             خبرة تمتد لعقود في تجارة السيارات الفاخرة والموثوقة
           </p>
 
