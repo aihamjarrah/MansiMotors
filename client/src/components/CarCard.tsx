@@ -23,7 +23,7 @@ export function CarCard({ car, onViewDetails, onToggleFavorite }: CarCardProps) 
   };
 
   return (
-    <Card className="overflow-hidden hover:shadow-xl transition-shadow group">
+    <Card className="premium-card overflow-hidden hover-lift group">
       <div className="relative">
         <img
           src={car.imageUrl || "/placeholder-car.jpg"}
@@ -41,19 +41,19 @@ export function CarCard({ car, onViewDetails, onToggleFavorite }: CarCardProps) 
       <CardContent className="p-6">
         <div className="flex justify-between items-start mb-4">
           <div>
-            <h3 className="text-xl font-bold text-gray-900">
+            <h3 className="text-xl font-black text-foreground">
               {car.brand} {car.model}
             </h3>
-            <p className="text-gray-600">{car.year}</p>
+            <p className="text-muted-foreground font-medium">{car.year}</p>
           </div>
           <div className="text-left">
-            <div className="text-2xl font-bold text-primary">
+            <div className="text-2xl font-black text-primary">
               {formatPrice(car.price)}
             </div>
           </div>
         </div>
 
-        <div className="grid grid-cols-3 gap-4 mb-6 text-sm text-gray-600">
+        <div className="grid grid-cols-3 gap-4 mb-6 text-sm text-muted-foreground font-medium">
           <div className="text-center">
             <Construction className="w-4 h-4 mx-auto mb-1 text-gray-400" />
             <div>{formatMileage(car.mileage)} كم</div>
@@ -87,7 +87,7 @@ export function CarCard({ car, onViewDetails, onToggleFavorite }: CarCardProps) 
 
         <div className="flex gap-3">
           <Button
-            className="flex-1"
+            className="flex-1 btn-primary"
             onClick={() => onViewDetails?.(car)}
             disabled={car.status === "sold"}
           >
