@@ -186,43 +186,43 @@ export default function Home() {
       </VideoBackground>
 
       {/* Stats Section */}
-      <section className="py-16 bg-white">
+      <section className="py-16 bg-background">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             <div className="text-center">
               <div className="text-4xl font-bold text-primary mb-2">
                 {stats?.yearsExperience || 26}+
               </div>
-              <div className="text-gray-600">سنة خبرة</div>
+              <div className="text-muted-foreground">سنة خبرة</div>
             </div>
             <div className="text-center">
               <div className="text-4xl font-bold text-primary mb-2">
                 {stats?.carsSold || 5000}+
               </div>
-              <div className="text-gray-600">سيارة مباعة</div>
+              <div className="text-muted-foreground">سيارة مباعة</div>
             </div>
             <div className="text-center">
               <div className="text-4xl font-bold text-primary mb-2">
                 {stats?.happyClients || 3500}+
               </div>
-              <div className="text-gray-600">عميل راضي</div>
+              <div className="text-muted-foreground">عميل راضي</div>
             </div>
             <div className="text-center">
               <div className="text-4xl font-bold text-primary mb-2">
                 {stats?.currentInventory || 150}+
               </div>
-              <div className="text-gray-600">سيارة متاحة</div>
+              <div className="text-muted-foreground">سيارة متاحة</div>
             </div>
           </div>
         </div>
       </section>
 
       {/* Car Inventory Section */}
-      <section id="inventory" className="py-20 bg-gray-50">
+      <section id="inventory" className="py-20 bg-muted/50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">مخزون السيارات</h2>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+            <h2 className="text-4xl font-bold text-foreground mb-4">مخزون السيارات</h2>
+            <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
               تصفح مجموعتنا المتنوعة من السيارات الفاخرة والاقتصادية
             </p>
           </div>

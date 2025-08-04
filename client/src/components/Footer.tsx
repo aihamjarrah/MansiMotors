@@ -3,7 +3,7 @@ import logoImage from "@assets/Pokecut_1754214321257_1754214363777.png";
 
 export function Footer() {
   return (
-    <footer className="bg-gray-900 text-white py-12" dir="rtl">
+    <footer className="bg-primary text-primary-foreground py-12" dir="rtl">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Company Info */}
