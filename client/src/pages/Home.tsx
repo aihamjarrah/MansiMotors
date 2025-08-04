@@ -154,7 +154,7 @@ export default function Home() {
       {/* Hero Section */}
       <VideoBackground>
         <div id="home" className="text-center text-white px-4 max-w-4xl mx-auto">
-          <h1 className="text-5xl md:text-7xl font-black mb-6 leading-tight tracking-tight text-white" style={{ fontFamily: 'Scheherazade New, serif' }}>
+          <h1 className="text-5xl md:text-7xl font-black mb-6 leading-tight tracking-tight bg-gradient-to-r from-white via-[#EFEDEB] to-[#9C9C93] bg-clip-text text-transparent" style={{ fontFamily: 'Scheherazade New, serif' }}>
             المنسي اخوان لتجارة السيارات
           </h1>
           <p className="text-xl md:text-3xl mb-8 font-bold tracking-wide professional-text text-shadow-lg transform transition-all duration-300 hover:scale-105 text-[#9C9C93]">
