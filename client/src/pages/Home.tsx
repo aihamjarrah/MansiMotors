@@ -151,14 +151,13 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-background" dir="rtl">
       <Navigation />
-
       {/* Hero Section */}
       <VideoBackground>
         <div id="home" className="text-center text-white px-4 max-w-4xl mx-auto">
           <h1 className="text-5xl md:text-7xl font-black mb-6 leading-tight tracking-tight text-white">
             المنسي اخوان لتجارة السيارات
           </h1>
-          <p className="text-xl md:text-3xl mb-8 text-[#362f2b] font-bold tracking-wide professional-text text-shadow-lg transform transition-all duration-300 hover:scale-105">
+          <p className="text-xl md:text-3xl mb-8 font-bold tracking-wide professional-text text-shadow-lg transform transition-all duration-300 hover:scale-105 text-[#9C9C93]">
             Al-Mansi Brothers Car Trading
           </p>
           <p className="text-lg md:text-xl mb-12 max-w-2xl mx-auto text-gray-100 professional-text">
@@ -184,7 +183,6 @@ export default function Home() {
           </div>
         </div>
       </VideoBackground>
-
       {/* Stats Section */}
       <section className="py-16 bg-background">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -216,7 +214,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Car Inventory Section */}
       <section id="inventory" className="py-20 bg-muted/50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -316,7 +313,6 @@ export default function Home() {
           )}
         </div>
       </section>
-
       {/* Services Section */}
       <section id="services" className="py-20 bg-background">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -390,7 +386,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* About Section */}
       <section id="about" className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -451,7 +446,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Testimonials Section */}
       <section className="py-20 bg-primary">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -507,7 +501,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Contact Section */}
       <section id="contact" className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -729,9 +722,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       <Footer />
-
       {/* Back to Top Button */}
       {showBackToTop && (
         <Button
