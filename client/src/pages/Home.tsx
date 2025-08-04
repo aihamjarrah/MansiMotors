@@ -158,7 +158,7 @@ export default function Home() {
           <h1 className="text-5xl md:text-7xl font-black mb-6 leading-tight tracking-tight text-white">
             المنسي اخوان لتجارة السيارات
           </h1>
-          <p className="text-xl md:text-3xl mb-8 text-white font-bold tracking-wide professional-text text-shadow-lg glass-card px-6 py-3 rounded-lg transform transition-all duration-300 hover:scale-105">
+          <p className="text-xl md:text-3xl mb-8 text-white font-bold tracking-wide professional-text text-shadow-lg transform transition-all duration-300 hover:scale-105">
             Al-Mansi Brothers Car Trading
           </p>
           <p className="text-lg md:text-xl mb-12 max-w-2xl mx-auto text-gray-100 professional-text">
