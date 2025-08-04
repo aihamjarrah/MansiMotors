@@ -7,7 +7,6 @@ import logoImage from "@assets/Pokecut_1754214321257_1754214363777.png";
 const navigationItems = [
   { href: "#home", label: "الرئيسية", labelEn: "Home" },
   { href: "#inventory", label: "المخزون", labelEn: "Inventory" },
-  { href: "#services", label: "الخدمات", labelEn: "Services" },
   { href: "#contact", label: "اتصل بنا", labelEn: "Contact" },
 ];
 

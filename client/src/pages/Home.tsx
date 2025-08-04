@@ -313,79 +313,7 @@ export default function Home() {
           )}
         </div>
       </section>
-      {/* Services Section */}
-      <section id="services" className="py-20 bg-background">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-black text-foreground mb-4">خدماتنا</h2>
-            <p className="text-xl text-muted-foreground max-w-2xl mx-auto professional-text">
-              نقدم مجموعة شاملة من الخدمات لضمان حصولكم على أفضل تجربة
-            </p>
-          </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div className="text-center group">
-              <div className="bg-primary bg-opacity-10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-opacity-20 transition-colors">
-                <Car className="text-primary w-8 h-8" />
-              </div>
-              <h3 className="text-xl font-bold text-foreground mb-4">بيع السيارات</h3>
-              <p className="text-muted-foreground professional-text">
-                مجموعة واسعة من السيارات الجديدة والمستعملة بأفضل الأسعار وأعلى جودة
-              </p>
-            </div>
-
-            <div className="text-center group">
-              <div className="bg-primary bg-opacity-10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-opacity-20 transition-colors">
-                <ArrowUpDown className="text-primary w-8 h-8" />
-              </div>
-              <h3 className="text-xl font-bold text-foreground mb-4">استبدال السيارات</h3>
-              <p className="text-muted-foreground professional-text">
-                خدمة استبدال سيارتكم القديمة بأخرى جديدة مع تقييم عادل ومنافس
-              </p>
-            </div>
-
-            <div className="text-center group">
-              <div className="bg-primary bg-opacity-10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-opacity-20 transition-colors">
-                <DollarSign className="text-primary w-8 h-8" />
-              </div>
-              <h3 className="text-xl font-bold text-foreground mb-4">تمويل السيارات</h3>
-              <p className="text-muted-foreground professional-text">
-                حلول تمويل مرنة ومناسبة مع أفضل البنوك والجهات التمويلية في المملكة
-              </p>
-            </div>
-
-            <div className="text-center group">
-              <div className="bg-primary bg-opacity-10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-opacity-20 transition-colors">
-                <Shield className="text-primary w-8 h-8" />
-              </div>
-              <h3 className="text-xl font-bold text-foreground mb-4">ضمان شامل</h3>
-              <p className="text-muted-foreground professional-text">
-                ضمان شامل على جميع السيارات مع خدمة ما بعد البيع المتميزة
-              </p>
-            </div>
-
-            <div className="text-center group">
-              <div className="bg-primary bg-opacity-10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-opacity-20 transition-colors">
-                <Wrench className="text-primary w-8 h-8" />
-              </div>
-              <h3 className="text-xl font-bold text-foreground mb-4">صيانة وإصلاح</h3>
-              <p className="text-muted-foreground professional-text">
-                مركز صيانة متكامل مع فنيين معتمدين وقطع غيار أصلية
-              </p>
-            </div>
-
-            <div className="text-center group">
-              <div className="bg-primary bg-opacity-10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-opacity-20 transition-colors">
-                <Truck className="text-primary w-8 h-8" />
-              </div>
-              <h3 className="text-xl font-bold text-foreground mb-4">توصيل مجاني</h3>
-              <p className="text-muted-foreground professional-text">
-                خدمة توصيل السيارات مجاناً إلى باب منزلكم في جميع أنحاء المملكة
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* Testimonials Section */}
       <section className="py-20 bg-primary">
