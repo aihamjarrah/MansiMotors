@@ -80,47 +80,7 @@ export function VideoBackground({ children }: VideoBackgroundProps) {
       {/* Content */}
       <div className="relative z-10">{children}</div>
 
-      {/* Video Upload Button */}
-      <Dialog open={showUploadModal} onOpenChange={setShowUploadModal}>
-        <DialogTrigger asChild>
-          <Button
-            variant="outline"
-            size="sm"
-            className="absolute top-4 right-4 bg-black/50 text-white border-white/30 hover:bg-black/70"
-          >
-            <Upload className="w-4 h-4 mr-2" />
-            تحديث الفيديو
-          </Button>
-        </DialogTrigger>
-        <DialogContent className="sm:max-w-md" dir="rtl">
-          <DialogHeader>
-            <DialogTitle>تحديث فيديو الخلفية</DialogTitle>
-          </DialogHeader>
-          <div className="space-y-4">
-            <p className="text-sm text-gray-600">
-              قم برفع فيديو جديد ليتم عرضه كخلفية للصفحة الرئيسية
-            </p>
-            <ObjectUploader
-              maxNumberOfFiles={1}
-              maxFileSize={52428800} // 50MB
-              onGetUploadParameters={getUploadParameters}
-              onComplete={handleUploadComplete}
-              buttonClassName="w-full"
-            >
-              <div className="flex items-center justify-center gap-2">
-                <Upload className="w-4 h-4" />
-                <span>اختر ملف فيديو</span>
-              </div>
-            </ObjectUploader>
-            <p className="text-xs text-gray-500 text-center">
-              يدعم: MP4, WebM, MOV (حد أقصى 50MB)
-            </p>
-            {updateVideoMutation.isPending && (
-              <p className="text-sm text-gray-600 text-center">جاري التحديث...</p>
-            )}
-          </div>
-        </DialogContent>
-      </Dialog>
+      
 
 
     </section>
