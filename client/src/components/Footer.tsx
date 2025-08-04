@@ -156,7 +156,7 @@ export function Footer() {
         rel="noopener noreferrer"
         className="fixed bottom-6 left-6 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg hover:bg-green-600 transition-colors z-40 bg-[#9c9c93]"
       >
-        <MessageCircle className="w-6 h-6" />
+        <i className="fab fa-whatsapp text-xl"></i>
       </a>
     </footer>
   );
