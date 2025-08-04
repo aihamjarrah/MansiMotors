@@ -386,66 +386,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-      {/* About Section */}
-      <section id="about" className="py-20 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div>
-              <h2 className="text-4xl font-bold text-gray-900 mb-6">من نحن</h2>
-              <p className="text-lg text-gray-600 mb-6">
-                المنسي اخوان لتجارة السيارات هي شركة رائدة في مجال تجارة السيارات في المملكة العربية السعودية،
-                تأسست عام 1998 وتمتلك خبرة تزيد عن 25 عاماً في هذا المجال.
-              </p>
-              <p className="text-lg text-gray-600 mb-6">
-                نحن نفخر بتقديم أفضل الخدمات لعملائنا الكرام من خلال مجموعة متنوعة من السيارات الفاخرة
-                والاقتصادية، مع ضمان الجودة والأسعار المنافسة.
-              </p>
 
-              <div className="space-y-4">
-                <div className="flex items-center gap-3">
-                  <div className="w-3 h-3 bg-primary rounded-full"></div>
-                  <span className="text-gray-700 font-medium">الثقة والشفافية في التعامل</span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <div className="w-3 h-3 bg-primary rounded-full"></div>
-                  <span className="text-gray-700 font-medium">جودة عالية في السيارات والخدمات</span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <div className="w-3 h-3 bg-primary rounded-full"></div>
-                  <span className="text-gray-700 font-medium">أسعار منافسة ومناسبة لجميع الفئات</span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <div className="w-3 h-3 bg-primary rounded-full"></div>
-                  <span className="text-gray-700 font-medium">خدمة عملاء متميزة على مدار الساعة</span>
-                </div>
-              </div>
-            </div>
-
-            <div className="grid grid-cols-2 gap-4">
-              <img
-                src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-                alt="معرض السيارات من الخارج"
-                className="rounded-lg shadow-lg"
-              />
-              <img
-                src="https://images.unsplash.com/photo-1562789870-f9a9b5d2b353?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-                alt="معرض السيارات من الداخل"
-                className="rounded-lg shadow-lg mt-8"
-              />
-              <img
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-                alt="فريق العمل المحترف"
-                className="rounded-lg shadow-lg"
-              />
-              <img
-                src="https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-                alt="منطقة خدمة العملاء"
-                className="rounded-lg shadow-lg mt-8"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
       {/* Testimonials Section */}
       <section className="py-20 bg-primary">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
