@@ -154,25 +154,11 @@ export default function Home() {
       {/* Hero Section */}
       <VideoBackground>
         <div id="home" className="text-center text-white px-4 max-w-4xl mx-auto">
-          <h1 
-            className="text-5xl md:text-7xl font-black mb-6 leading-tight tracking-tight bg-clip-text text-transparent drop-shadow-lg" 
-            style={{ 
-              fontFamily: 'Scheherazade New, serif',
-              background: `
-                linear-gradient(135deg, 
-                  rgba(255,255,255,0.95) 0%, 
-                  rgba(156,156,147,0.9) 30%, 
-                  rgba(54,47,43,0.85) 70%,
-                  rgba(62,47,38,0.9) 100%
-                ),
-                url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='0.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17h.01M17 17h.01M5 17h12a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2Z'/%3E%3Cpath d='M5 9V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2'/%3E%3C/svg%3E") repeat`,
-              backgroundSize: '60px 60px, 40px 40px',
-              backgroundPosition: '0 0, 20px 20px',
-              WebkitBackgroundClip: 'text',
-              backgroundClip: 'text',
-              filter: 'drop-shadow(2px 2px 4px rgba(0,0,0,0.3))'
-            }}
-          >
+          <h1 className="text-5xl md:text-7xl font-black mb-6 leading-tight tracking-tight text-white" style={{ 
+            fontFamily: 'Scheherazade New, serif',
+            textShadow: '3px 3px 6px rgba(0,0,0,0.7), 1px 1px 3px rgba(0,0,0,0.5)',
+            letterSpacing: '0.02em'
+          }}>
             المنسي اخوان لتجارة السيارات
           </h1>
           <p className="text-xl md:text-3xl mb-8 font-bold tracking-wide professional-text text-shadow-lg transform transition-all duration-300 hover:scale-105 text-[#9C9C93]">
