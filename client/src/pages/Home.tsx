@@ -154,54 +154,7 @@ export default function Home() {
       {/* Hero Section */}
       <VideoBackground>
         <div id="home" className="text-center text-white px-4 max-w-4xl mx-auto">
-          {/* Font Preview Section */}
-          <div className="mb-8 p-6 bg-black bg-opacity-50 rounded-lg">
-            <h3 className="text-lg mb-4 text-yellow-400">Font Preview - Choose Your Style:</h3>
-            
-            {/* Option 1: Amiri */}
-            <div className="mb-4 p-2 border border-gray-400 rounded">
-              <p className="text-sm text-gray-300 mb-1">1. Amiri (Classic Arabic Serif)</p>
-              <h1 className="text-3xl md:text-5xl font-bold leading-tight text-white" style={{ fontFamily: 'Amiri, serif' }}>
-                المنسي اخوان لتجارة السيارات
-              </h1>
-            </div>
-            
-            {/* Option 2: Tajawal */}
-            <div className="mb-4 p-2 border border-gray-400 rounded">
-              <p className="text-sm text-gray-300 mb-1">2. Tajawal (Modern Sans-Serif)</p>
-              <h1 className="text-3xl md:text-5xl font-bold leading-tight text-white" style={{ fontFamily: 'Tajawal, sans-serif' }}>
-                المنسي اخوان لتجارة السيارات
-              </h1>
-            </div>
-            
-            {/* Option 3: Cairo */}
-            <div className="mb-4 p-2 border border-gray-400 rounded">
-              <p className="text-sm text-gray-300 mb-1">3. Cairo (Contemporary)</p>
-              <h1 className="text-3xl md:text-5xl font-bold leading-tight text-white" style={{ fontFamily: 'Cairo, sans-serif' }}>
-                المنسي اخوان لتجارة السيارات
-              </h1>
-            </div>
-            
-            {/* Option 4: Noto Sans Arabic (Current) */}
-            <div className="mb-4 p-2 border border-yellow-400 rounded bg-yellow-400 bg-opacity-10">
-              <p className="text-sm text-yellow-300 mb-1">4. Noto Sans Arabic (Current Font)</p>
-              <h1 className="text-3xl md:text-5xl font-bold leading-tight text-white" style={{ fontFamily: 'Noto Sans Arabic, sans-serif' }}>
-                المنسي اخوان لتجارة السيارات
-              </h1>
-            </div>
-            
-            {/* Option 5: Scheherazade New */}
-            <div className="mb-4 p-2 border border-gray-400 rounded">
-              <p className="text-sm text-gray-300 mb-1">5. Scheherazade New (Traditional Calligraphy)</p>
-              <h1 className="text-3xl md:text-5xl font-bold leading-tight text-white" style={{ fontFamily: 'Scheherazade New, serif' }}>
-                المنسي اخوان لتجارة السيارات
-              </h1>
-            </div>
-            
-            <p className="text-sm text-gray-300 mt-4">Tell me which number you prefer and I'll apply it to your main heading!</p>
-          </div>
-          
-          <h1 className="text-5xl md:text-7xl font-black mb-6 leading-tight tracking-tight text-white">
+          <h1 className="text-5xl md:text-7xl font-black mb-6 leading-tight tracking-tight text-white" style={{ fontFamily: 'Scheherazade New, serif' }}>
             المنسي اخوان لتجارة السيارات
           </h1>
           <p className="text-xl md:text-3xl mb-8 font-bold tracking-wide professional-text text-shadow-lg transform transition-all duration-300 hover:scale-105 text-[#9C9C93]">
