@@ -3,52 +3,52 @@
 @tailwind utilities;
 
 :root {
-  /* English Walnut - Dark brown for main backgrounds */
-  --background: hsl(25, 12%, 19%);
-  --foreground: hsl(47, 14%, 90%);
-  --muted: hsl(25, 12%, 25%);
-  --muted-foreground: hsl(0, 0%, 70%);
-  --popover: hsl(25, 12%, 22%);
-  --popover-foreground: hsl(47, 14%, 90%);
-  --card: hsl(25, 12%, 22%);
-  --card-foreground: hsl(47, 14%, 90%);
-  --border: hsl(25, 12%, 30%);
-  --input: hsl(25, 12%, 25%);
-  /* Lemon Grass - Muted green for primary accent */
-  --primary: hsl(82, 22%, 62%);
-  --primary-foreground: hsl(25, 12%, 19%);
-  --secondary: hsl(25, 12%, 25%);
-  --secondary-foreground: hsl(47, 14%, 85%);
-  --accent: hsl(82, 22%, 62%);
-  --accent-foreground: hsl(25, 12%, 19%);
+  /* Cararra - Light cream for main backgrounds */
+  --background: hsl(47, 14%, 94%);
+  --foreground: hsl(25, 12%, 19%);
+  --muted: hsl(47, 14%, 90%);
+  --muted-foreground: hsl(25, 12%, 40%);
+  --popover: hsl(47, 14%, 96%);
+  --popover-foreground: hsl(25, 12%, 19%);
+  --card: hsl(47, 14%, 96%);
+  --card-foreground: hsl(25, 12%, 19%);
+  --border: hsl(47, 14%, 85%);
+  --input: hsl(47, 14%, 90%);
+  /* English Walnut - Dark brown for buttons and interactive elements */
+  --primary: hsl(25, 12%, 19%);
+  --primary-foreground: hsl(47, 14%, 94%);
+  --secondary: hsl(47, 14%, 88%);
+  --secondary-foreground: hsl(25, 12%, 19%);
+  --accent: hsl(25, 12%, 19%);
+  --accent-foreground: hsl(47, 14%, 94%);
   --destructive: hsl(0, 70%, 60%);
-  --destructive-foreground: hsl(47, 14%, 90%);
-  --ring: hsl(82, 22%, 62%);
+  --destructive-foreground: hsl(47, 14%, 94%);
+  --ring: hsl(25, 12%, 19%);
   --radius: 0.5rem;
 }
 
 .dark {
-  /* Even darker English Walnut theme */
+  /* Dark mode with English Walnut backgrounds and Cararra text */
   --background: hsl(25, 15%, 12%);
   --foreground: hsl(47, 18%, 95%);
   --muted: hsl(25, 15%, 18%);
-  --muted-foreground: hsl(0, 0%, 75%);
+  --muted-foreground: hsl(47, 14%, 70%);
   --popover: hsl(25, 15%, 15%);
   --popover-foreground: hsl(47, 18%, 95%);
   --card: hsl(25, 15%, 15%);
   --card-foreground: hsl(47, 18%, 95%);
   --border: hsl(25, 15%, 22%);
   --input: hsl(25, 15%, 18%);
-  /* Enhanced Lemon Grass for dark mode */
-  --primary: hsl(82, 25%, 65%);
+  /* Cararra for dark mode buttons */
+  --primary: hsl(47, 14%, 94%);
   --primary-foreground: hsl(25, 15%, 12%);
   --secondary: hsl(25, 15%, 18%);
   --secondary-foreground: hsl(47, 18%, 90%);
-  --accent: hsl(82, 25%, 65%);
+  --accent: hsl(47, 14%, 94%);
   --accent-foreground: hsl(25, 15%, 12%);
   --destructive: hsl(0, 65%, 55%);
   --destructive-foreground: hsl(47, 18%, 95%);
-  --ring: hsl(82, 25%, 65%);
+  --ring: hsl(47, 14%, 94%);
   --radius: 0.5rem;
 }
 
@@ -143,46 +143,46 @@
     letter-spacing: -0.01em;
   }
 
-  /* Professional automotive styling with new palette */
+  /* Professional automotive styling with English Walnut */
   .automotive-gradient {
-    background: linear-gradient(135deg, hsl(82, 22%, 62%) 0%, hsl(25, 12%, 25%) 100%);
+    background: linear-gradient(135deg, hsl(25, 12%, 19%) 0%, hsl(25, 12%, 25%) 100%);
   }
 
-  /* Professional Button Styling with Lemon Grass */
+  /* Professional Button Styling with English Walnut */
   .btn-primary {
-    background: hsl(82, 22%, 62%);
-    color: hsl(25, 12%, 19%);
+    background: hsl(25, 12%, 19%);
+    color: hsl(47, 14%, 94%);
     font-family: "Roboto Slab", "Noto Sans Arabic", serif;
     font-weight: 700;
     letter-spacing: -0.015em;
     transition: all 0.3s ease;
-    box-shadow: 0 6px 20px rgba(156, 201, 156, 0.25);
+    box-shadow: 0 6px 20px rgba(62, 47, 38, 0.25);
     border: none;
   }
 
   .btn-primary:hover {
-    background: hsl(82, 25%, 65%);
+    background: hsl(25, 12%, 25%);
     transform: translateY(-2px);
-    box-shadow: 0 8px 25px rgba(156, 201, 156, 0.35);
+    box-shadow: 0 8px 25px rgba(62, 47, 38, 0.35);
   }
 
-  /* Premium Card Styling with new palette */
+  /* Premium Card Styling with light theme */
   .premium-card {
     backdrop-filter: blur(20px);
-    background: hsl(25, 12%, 16%);
-    border: 1px solid hsl(82, 22%, 62%, 0.3);
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+    background: hsl(47, 14%, 96%);
+    border: 1px solid hsl(25, 12%, 19%, 0.15);
+    box-shadow: 0 10px 40px rgba(62, 47, 38, 0.1);
     transition: all 0.3s ease;
   }
 
   .premium-card:hover {
     transform: translateY(-6px);
-    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.5), 
-                0 0 20px rgba(156, 201, 156, 0.2);
-    border-color: hsl(82, 22%, 62%, 0.5);
+    box-shadow: 0 15px 50px rgba(62, 47, 38, 0.15), 
+                0 0 20px rgba(62, 47, 38, 0.1);
+    border-color: hsl(25, 12%, 19%, 0.25);
   }
 
-  /* Cararra light sections */
+  /* Light sections using Cararra */
   .light-section {
     background: hsl(47, 14%, 94%);
     color: hsl(25, 12%, 19%);
