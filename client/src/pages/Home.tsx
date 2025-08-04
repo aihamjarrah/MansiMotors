@@ -176,7 +176,7 @@ export default function Home() {
             <Button
               variant="outline"
               size="lg"
-              className="px-8 py-4 border-2 border-white hover:bg-white hover:text-primary bg-[#362f2b] text-[#ffffff]"
+              className="px-8 py-4 border-2 border-white bg-white text-[#362f2b] hover:bg-[#362f2b] hover:text-white"
               onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
             >
               اتصل بنا الآن
