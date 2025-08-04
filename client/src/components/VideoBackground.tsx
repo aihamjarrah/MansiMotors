@@ -60,21 +60,22 @@ export function VideoBackground({ children }: VideoBackgroundProps) {
       {/* Video Background */}
       <video
         ref={videoRef}
-        className="absolute inset-0 w-full h-full object-cover"
+        className="absolute inset-0 w-full h-full object-cover brightness-110 contrast-105"
         autoPlay
         muted
         loop
         playsInline
+        preload="metadata"
         onError={() => console.log("Video failed to load, using fallback")}
       >
         <source src={videoSrc} type="video/mp4" />
       </video>
       
       {/* Fallback background if video fails */}
-      <div className="absolute inset-0 bg-gradient-to-r from-gray-900 via-gray-800 to-gray-700 opacity-90" />
+      <div className="absolute inset-0 bg-gradient-to-r from-gray-900 via-gray-800 to-gray-700 opacity-70" />
 
-      {/* Dark overlay for text readability */}
-      <div className="absolute inset-0 bg-black bg-opacity-40" />
+      {/* Light overlay for text readability */}
+      <div className="absolute inset-0 bg-black bg-opacity-20" />
 
       {/* Content */}
       <div className="relative z-10">{children}</div>
