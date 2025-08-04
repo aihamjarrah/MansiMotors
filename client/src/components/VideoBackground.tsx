@@ -71,7 +71,7 @@ export function VideoBackground({ children }: VideoBackgroundProps) {
 
   const videoSrc = heroVideo?.videoPath 
     ? `${heroVideo.videoPath}`
-    : "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4";
+    : "/videos/hero-video.mp4";
 
   return (
     <section className="relative h-screen flex items-center justify-center overflow-hidden">
@@ -85,11 +85,15 @@ export function VideoBackground({ children }: VideoBackgroundProps) {
         playsInline
         onPlay={() => setIsPlaying(true)}
         onPause={() => setIsPlaying(false)}
+        onError={() => console.log("Video failed to load, using fallback")}
       >
         <source src={videoSrc} type="video/mp4" />
         {/* Fallback for browsers that don't support video */}
         <div className="absolute inset-0 bg-gradient-to-r from-blue-900 to-blue-700" />
       </video>
+      
+      {/* Fallback background image if video fails */}
+      <div className="absolute inset-0 bg-gradient-to-r from-blue-900 via-blue-800 to-blue-700 opacity-90" />
 
       {/* Dark overlay for text readability */}
       <div className="absolute inset-0 bg-black bg-opacity-40" />
