@@ -167,7 +167,7 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button
               size="lg"
-              className="px-8 py-4"
+              className="px-8 py-4 bg-[#9C9C93]"
               onClick={() => document.getElementById("inventory")?.scrollIntoView({ behavior: "smooth" })}
             >
               تصفح المخزون
