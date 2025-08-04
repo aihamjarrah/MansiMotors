@@ -8,7 +8,6 @@ const navigationItems = [
   { href: "#home", label: "الرئيسية", labelEn: "Home" },
   { href: "#inventory", label: "المخزون", labelEn: "Inventory" },
   { href: "#services", label: "الخدمات", labelEn: "Services" },
-  { href: "#about", label: "من نحن", labelEn: "About" },
   { href: "#contact", label: "اتصل بنا", labelEn: "Contact" },
 ];
 
