@@ -149,13 +149,12 @@ export function Footer() {
           </div>
         </div>
       </div>
-
       {/* Floating WhatsApp Button */}
       <a
         href="https://wa.me/966501234567"
         target="_blank"
         rel="noopener noreferrer"
-        className="fixed bottom-6 left-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg hover:bg-green-600 transition-colors z-40"
+        className="fixed bottom-6 left-6 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg hover:bg-green-600 transition-colors z-40 bg-[#9c9c93]"
       >
         <MessageCircle className="w-6 h-6" />
       </a>
