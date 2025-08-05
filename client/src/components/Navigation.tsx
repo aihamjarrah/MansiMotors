@@ -66,7 +66,7 @@ export function Navigation() {
             display: 'grid',
             gridTemplateColumns: 'auto 1fr',
             alignItems: 'center',
-            height: '5rem',
+            height: '8rem',
             width: '100%',
             gap: '4rem'
           }}
@@ -82,11 +82,11 @@ export function Navigation() {
               gap: '2.5rem'
             }}
           >
-            {/* Logo */}
+            {/* Logo - 2x Bigger */}
             <div 
               style={{
-                width: '5rem',
-                height: '5rem',
+                width: '10rem',
+                height: '10rem',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -104,8 +104,8 @@ export function Navigation() {
                 src={logoImage} 
                 alt="المنسي اخوان لتجارة السيارات" 
                 style={{
-                  width: '4rem',
-                  height: '4rem',
+                  width: '8rem',
+                  height: '8rem',
                   objectFit: 'contain',
                   filter: 'drop-shadow(0 4px 12px rgba(0, 0, 0, 0.4))',
                   transition: 'filter 0.3s ease'
