@@ -68,17 +68,17 @@ export function Navigation() {
             width: '100%'
           }}
         >
-          {/* Logo - Top Left, 4x Original Size (16rem) */}
+          {/* Logo - Top Right, 4x Original Size (16rem) */}
           <div 
             style={{
               position: 'absolute',
               top: '1rem',
-              left: '2rem',
+              right: '2rem',
               width: '18rem',
               height: '18rem',
               display: 'flex',
               alignItems: 'center',
-              justifyContent: 'flex-start',
+              justifyContent: 'flex-end',
               transition: 'transform 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
               flexShrink: 0,
               zIndex: 10
@@ -103,13 +103,13 @@ export function Navigation() {
             />
           </div>
 
-          {/* Desktop Navigation - Top Right */}
+          {/* Desktop Navigation - Top Left */}
           <nav 
             className="hidden md:block"
             style={{
               position: 'absolute',
               top: '2rem',
-              right: '2rem',
+              left: '2rem',
               zIndex: 10
             }}
           >
@@ -177,12 +177,12 @@ export function Navigation() {
 
 
 
-          {/* Mobile Menu - Top Right */}
+          {/* Mobile Menu - Top Left */}
           <div 
             className="md:hidden"
             style={{
               position: 'absolute',
-              right: '2rem',
+              left: '2rem',
               top: '2rem',
               zIndex: 10
             }}
