@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Menu } from "lucide-react";
-import logoImage from "@assets/Pokecut_1754214321257_1754214363777.png";
+import logoImage from "@assets/almansi logo_1754374756001.png";
 
 const navigationItems = [
   { href: "#home", label: "الرئيسية", labelEn: "Home" },
