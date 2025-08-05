@@ -14,6 +14,7 @@ export function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
   const [language, setLanguage] = useState<"ar" | "en">("ar");
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isVisible, setIsVisible] = useState(true);
 
   const toggleLanguage = () => {
     setLanguage(language === "ar" ? "en" : "ar");
@@ -23,7 +24,13 @@ export function Navigation() {
   useEffect(() => {
     const handleScroll = () => {
       const heroHeight = window.innerHeight;
-      setIsScrolled(window.scrollY > heroHeight * 0.8);
+      const scrollY = window.scrollY;
+      
+      // Hide navbar when scrolling past hero section
+      setIsVisible(scrollY <= heroHeight);
+      
+      // Background change for when navbar is visible and scrolled
+      setIsScrolled(scrollY > heroHeight * 0.1);
     };
 
     window.addEventListener("scroll", handleScroll);
@@ -39,11 +46,20 @@ export function Navigation() {
   };
 
   return (
-    <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-      isScrolled 
-        ? 'bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-200' 
-        : 'bg-transparent'
-    }`} dir="rtl">
+    <nav 
+      className={`fixed top-0 w-full z-50 transition-all duration-500 ${
+        isScrolled 
+          ? 'bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-200' 
+          : 'bg-transparent'
+      } ${
+        isVisible ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0'
+      }`} 
+      dir="rtl"
+      style={{
+        transform: isVisible ? 'translateY(0)' : 'translateY(-100%)',
+        transition: 'transform 0.5s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.5s ease'
+      }}
+    >
       <div 
         className="max-w-7xl mx-auto"
         style={{
