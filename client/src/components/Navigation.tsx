@@ -68,17 +68,17 @@ export function Navigation() {
             width: '100%'
           }}
         >
-          {/* Logo - Top Right, 4x Original Size (16rem) */}
+          {/* Logo - Top Left, 4x Original Size (16rem) */}
           <div 
             style={{
               position: 'absolute',
               top: '1rem',
-              right: '2rem',
+              left: '2rem',
               width: '18rem',
               height: '18rem',
               display: 'flex',
               alignItems: 'center',
-              justifyContent: 'flex-end',
+              justifyContent: 'flex-start',
               transition: 'transform 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
               flexShrink: 0,
               zIndex: 10
