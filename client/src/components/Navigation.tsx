@@ -100,7 +100,7 @@ export function Navigation() {
                 filter: 'drop-shadow(0 6px 16px rgba(0, 0, 0, 0.5))',
                 transition: 'filter 0.3s ease'
               }}
-              className="ml-[323px] mr-[323px] mt-[0px] mb-[0px] pl-[-7px] pr-[-7px] pt-[0px] pb-[0px]" />
+              className="mt-[0px] mb-[0px] pl-[-7px] pr-[-7px] pt-[0px] pb-[0px] ml-[260px] mr-[260px]" />
           </div>
 
           {/* Desktop Navigation - Top Left */}
