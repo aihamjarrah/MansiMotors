@@ -28,9 +28,6 @@ export function Navigation() {
       
       // Hide navbar when scrolling past hero section
       setIsVisible(scrollY <= heroHeight);
-      
-      // Background change for when navbar is visible and scrolled
-      setIsScrolled(scrollY > heroHeight * 0.1);
     };
 
     window.addEventListener("scroll", handleScroll);
@@ -47,11 +44,7 @@ export function Navigation() {
 
   return (
     <nav 
-      className={`fixed top-0 w-full z-50 transition-all duration-500 ${
-        isScrolled 
-          ? 'bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-200' 
-          : 'bg-transparent'
-      } ${
+      className={`fixed top-0 w-full z-50 transition-all duration-500 bg-transparent ${
         isVisible ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0'
       }`} 
       dir="rtl"
@@ -100,11 +93,7 @@ export function Navigation() {
                 <li key={item.href} style={{ margin: 0 }}>
                   <button
                     onClick={() => scrollToSection(item.href)}
-                    className={`transition-all font-medium ${
-                      isScrolled 
-                        ? 'text-gray-800 hover:text-[#9C9C93]' 
-                        : 'text-white hover:text-[#9C9C93]'
-                    }`}
+                    className="transition-all font-medium text-white hover:text-[#9C9C93]"
                     style={{
                       fontSize: '1.1rem',
                       fontWeight: '500',
@@ -118,12 +107,8 @@ export function Navigation() {
                       overflow: 'hidden'
                     }}
                     onMouseEnter={(e) => {
-                      if (!isScrolled) {
-                        e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.1)';
-                        e.currentTarget.style.backdropFilter = 'blur(10px)';
-                      } else {
-                        e.currentTarget.style.backgroundColor = 'rgba(156, 156, 147, 0.1)';
-                      }
+                      e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.1)';
+                      e.currentTarget.style.backdropFilter = 'blur(10px)';
                     }}
                     onMouseLeave={(e) => {
                       e.currentTarget.style.backgroundColor = 'transparent';
@@ -139,11 +124,7 @@ export function Navigation() {
                   variant="outline"
                   size="sm"
                   onClick={toggleLanguage}
-                  className={`transition-all ${
-                    isScrolled 
-                      ? 'bg-transparent border-gray-600 text-gray-800 hover:bg-gray-800 hover:text-white' 
-                      : 'bg-transparent border-white text-white hover:bg-white hover:text-black'
-                  }`}
+                  className="transition-all bg-transparent border-white text-white hover:bg-white hover:text-black"
                   style={{
                     borderRadius: '0.5rem',
                     padding: '0.5rem 1rem',
@@ -215,11 +196,7 @@ export function Navigation() {
                 <Button 
                   variant="ghost" 
                   size="sm" 
-                  className={`transition-all ${
-                    isScrolled 
-                      ? 'text-gray-800 hover:bg-gray-200' 
-                      : 'text-white hover:bg-white/20'
-                  }`}
+                  className="transition-all text-white hover:bg-white/20"
                   style={{
                     padding: '0.75rem',
                     borderRadius: '0.5rem',
