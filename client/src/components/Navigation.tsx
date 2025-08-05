@@ -90,9 +90,9 @@ export function Navigation() {
               e.currentTarget.style.transform = 'scale(1)';
             }}
           >
-            <img 
-              src={logoImage} 
-              alt="المنسي اخوان لتجارة السيارات" 
+            <img
+              src={logoImage}
+              alt="المنسي اخوان لتجارة السيارات"
               style={{
                 width: '16rem',
                 height: '16rem',
@@ -100,7 +100,7 @@ export function Navigation() {
                 filter: 'drop-shadow(0 6px 16px rgba(0, 0, 0, 0.5))',
                 transition: 'filter 0.3s ease'
               }}
-            />
+              className="ml-[323px] mr-[323px] mt-[0px] mb-[0px] pl-[-7px] pr-[-7px] pt-[0px] pb-[0px]" />
           </div>
 
           {/* Desktop Navigation - Top Left */}
