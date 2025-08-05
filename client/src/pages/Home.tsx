@@ -168,39 +168,24 @@ export default function Home() {
         >
           <div style={{
             display: 'grid',
-            gridTemplateRows: 'auto auto auto',
-            gap: '2rem',
+            gridTemplateRows: 'auto auto',
+            gap: '3rem',
             alignItems: 'center',
             justifyItems: 'center',
             width: '100%',
             maxWidth: '1200px'
           }}>
-            {/* Main Title */}
-            <h1 
-              className="text-5xl md:text-7xl lg:text-8xl font-black leading-none tracking-tight text-white" 
-              style={{ 
-                fontFamily: 'Scheherazade New, serif',
-                textShadow: '4px 4px 8px rgba(0,0,0,0.8), 2px 2px 4px rgba(0,0,0,0.6)',
-                letterSpacing: '0.02em',
-                gridRow: '1',
-                alignSelf: 'center',
-                lineHeight: '1.1',
-                marginBottom: '0'
-              }}
-            >
-              المنسي اخوان لتجارة السيارات
-            </h1>
-
             {/* Subtitle */}
             <p 
-              className="text-xl md:text-3xl lg:text-4xl font-light tracking-widest uppercase professional-text text-shadow-lg transform transition-all duration-500 hover:scale-105 text-[#9C9C93]" 
+              className="text-2xl md:text-4xl lg:text-5xl font-light tracking-widest uppercase professional-text text-shadow-lg transform transition-all duration-500 hover:scale-105 text-[#9C9C93]" 
               style={{
                 fontFamily: 'Inter, sans-serif',
                 letterSpacing: '0.2em',
-                gridRow: '2',
+                gridRow: '1',
                 alignSelf: 'center',
                 fontWeight: '300',
-                marginBottom: '0'
+                marginBottom: '0',
+                textAlign: 'center'
               }}
             >
               Al-Mansi Brothers Car Trading
@@ -210,7 +195,7 @@ export default function Home() {
             <div 
               className="flex flex-col sm:flex-row gap-6 justify-center"
               style={{
-                gridRow: '3',
+                gridRow: '2',
                 alignSelf: 'center',
                 width: '100%',
                 maxWidth: '600px',

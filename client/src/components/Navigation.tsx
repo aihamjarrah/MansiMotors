@@ -141,24 +141,43 @@ export function Navigation() {
             </ul>
           </nav>
 
-          {/* Logo - Professional Right Alignment */}
+          {/* Logo and Main Header - Professional Right Alignment */}
           <div 
             style={{
               gridColumn: '2',
               justifySelf: 'end',
               display: 'flex',
               alignItems: 'center',
-              height: '100%'
+              height: '100%',
+              gap: '1.5rem'
             }}
           >
+            {/* Main Company Title - Hidden on mobile */}
+            <h1 
+              className="hidden lg:block text-white font-black tracking-tight"
+              style={{
+                fontFamily: 'Scheherazade New, serif',
+                fontSize: '2rem',
+                lineHeight: '1.1',
+                textShadow: '3px 3px 6px rgba(0,0,0,0.7), 1px 1px 3px rgba(0,0,0,0.5)',
+                letterSpacing: '0.02em',
+                marginBottom: '0',
+                whiteSpace: 'nowrap'
+              }}
+            >
+              المنسي اخوان لتجارة السيارات
+            </h1>
+
+            {/* Logo */}
             <div 
               style={{
-                width: '6rem',
-                height: '6rem',
+                width: '5rem',
+                height: '5rem',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                transition: 'transform 0.3s cubic-bezier(0.4, 0, 0.2, 1)'
+                transition: 'transform 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
+                flexShrink: 0
               }}
               onMouseEnter={(e) => {
                 e.currentTarget.style.transform = 'scale(1.05)';
@@ -171,8 +190,8 @@ export function Navigation() {
                 src={logoImage} 
                 alt="المنسي اخوان لتجارة السيارات" 
                 style={{
-                  width: '5rem',
-                  height: '5rem',
+                  width: '4rem',
+                  height: '4rem',
                   objectFit: 'contain',
                   filter: 'drop-shadow(0 4px 12px rgba(0, 0, 0, 0.4))',
                   transition: 'filter 0.3s ease'
