@@ -166,15 +166,6 @@ export default function Home() {
             <p className="text-xl md:text-2xl mb-8 text-white/90">
               {t("hero.subtitle")}
             </p>
-            <div className="flex justify-center">
-              <Button
-                size="lg"
-                className="bg-primary hover:bg-primary/90 text-white px-8 py-3 text-lg"
-                onClick={() => document.getElementById("cars")?.scrollIntoView({ behavior: "smooth" })}
-              >
-                {t("hero.viewCars")}
-              </Button>
-            </div>
           </div>
         </div>
       </VideoBackground>
