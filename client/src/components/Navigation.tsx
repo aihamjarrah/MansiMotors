@@ -2,23 +2,25 @@ import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Menu } from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
 import logoImage from "@assets/almansi logo_1754374756001.png";
 
-const navigationItems = [
-  { href: "#home", label: "الرئيسية", labelEn: "Home" },
-  { href: "#inventory", label: "المخزون", labelEn: "Inventory" },
-  { href: "#contact", label: "اتصل بنا", labelEn: "Contact" },
-];
-
 export function Navigation() {
+  const { language, setLanguage, t, isRTL } = useLanguage();
   const [isOpen, setIsOpen] = useState(false);
-  const [language, setLanguage] = useState<"ar" | "en">("ar");
   const [isScrolled, setIsScrolled] = useState(false);
   const [isVisible, setIsVisible] = useState(true);
 
+  const navigationItems = [
+    { href: "#home", label: t("nav.home") },
+    { href: "#cars", label: t("nav.cars") },
+    { href: "#about", label: t("nav.about") },
+    { href: "#services", label: t("nav.services") },
+    { href: "#contact", label: t("nav.contact") },
+  ];
+
   const toggleLanguage = () => {
     setLanguage(language === "ar" ? "en" : "ar");
-    // In a real app, this would trigger a language change context
   };
 
   useEffect(() => {
@@ -47,7 +49,7 @@ export function Navigation() {
       className={`fixed top-0 w-full z-50 transition-all duration-500 bg-transparent ${
         isVisible ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0'
       }`} 
-      dir="rtl"
+      dir={isRTL ? "rtl" : "ltr"}
       style={{
         transform: isVisible ? 'translateY(0)' : 'translateY(-100%)',
         transition: 'transform 0.5s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.5s ease'
@@ -149,7 +151,7 @@ export function Navigation() {
                       e.currentTarget.style.backdropFilter = 'none';
                     }}
                   >
-                    {language === "ar" ? item.label : item.labelEn}
+                    {item.label}
                   </button>
                 </li>
               ))}
@@ -203,7 +205,7 @@ export function Navigation() {
                   <Menu className="w-6 h-6" />
                 </Button>
               </SheetTrigger>
-              <SheetContent side="right" dir="rtl">
+              <SheetContent side={isRTL ? "right" : "left"} dir={isRTL ? "rtl" : "ltr"}>
                 <div className="flex flex-col gap-4 mt-8">
                   {navigationItems.map((item) => (
                     <button
@@ -211,7 +213,7 @@ export function Navigation() {
                       onClick={() => scrollToSection(item.href)}
                       className="text-right px-3 py-2 text-gray-700 hover:bg-gray-100 rounded-md"
                     >
-                      {language === "ar" ? item.label : item.labelEn}
+                      {item.label}
                     </button>
                   ))}
                   <Button

@@ -3,6 +3,7 @@ import { useQuery, useMutation } from "@tanstack/react-query";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { Navigation } from "@/components/Navigation";
 import { VideoBackground } from "@/components/VideoBackground";
 import { CarCard } from "@/components/CarCard";
@@ -31,18 +32,8 @@ import {
 } from "lucide-react";
 import type { Car as CarType } from "@shared/schema";
 
-const contactFormSchema = z.object({
-  firstName: z.string().min(2, "الاسم الأول مطلوب"),
-  lastName: z.string().min(2, "الاسم الأخير مطلوب"),
-  email: z.string().email("البريد الإلكتروني غير صحيح"),
-  phone: z.string().min(10, "رقم الهاتف غير صحيح"),
-  inquiryType: z.string().min(1, "نوع الاستفسار مطلوب"),
-  message: z.string().min(10, "الرسالة قصيرة جداً"),
-});
-
-type ContactFormData = z.infer<typeof contactFormSchema>;
-
 export default function Home() {
+  const { t, isRTL } = useLanguage();
   const [showBackToTop, setShowBackToTop] = useState(false);
   const [carFilters, setCarFilters] = useState({
     brand: "",
@@ -50,6 +41,17 @@ export default function Home() {
     price: "",
   });
   const { toast } = useToast();
+
+  const contactFormSchema = z.object({
+    firstName: z.string().min(2, t("contact.validation.firstNameRequired")),
+    lastName: z.string().min(2, t("contact.validation.lastNameRequired")),
+    email: z.string().email(t("contact.validation.emailInvalid")),
+    phone: z.string().min(10, t("contact.validation.phoneInvalid")),
+    inquiryType: z.string().min(1, t("contact.validation.inquiryTypeRequired")),
+    message: z.string().min(10, t("contact.validation.messageShort")),
+  });
+
+  type ContactFormData = z.infer<typeof contactFormSchema>;
 
   // Fetch cars with filters
   const carsQueryKey = ["/api/cars", 
