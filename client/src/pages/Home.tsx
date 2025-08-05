@@ -150,61 +150,41 @@ export default function Home() {
   };
 
   return (
-    <div className="min-h-screen bg-background" dir="rtl">
+    <div className="min-h-screen bg-background" dir={isRTL ? "rtl" : "ltr"}>
       <Navigation />
+      
       {/* Hero Section */}
       <VideoBackground>
         <div 
           id="home" 
-          className="text-white px-6 lg:px-8"
-          style={{
-            minHeight: '80vh',
-            maxWidth: '90vw',
-            margin: '0 auto',
-            display: 'flex',
-            flexDirection: 'column',
-            justifyContent: 'flex-end',
-            alignItems: 'center',
-            paddingBottom: '4rem'
-          }}
+          className="relative flex items-center justify-center min-h-screen text-white"
         >
-
-
-            {/* Buttons */}
-            <div 
-              className="flex flex-row gap-6 justify-center"
-              style={{
-                alignItems: 'center'
-              }}
-            >
+          <div className="text-center px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+            <h1 className="text-4xl md:text-6xl font-bold mb-6">
+              {t("hero.title")}
+            </h1>
+            <p className="text-xl md:text-2xl mb-8 text-white/90">
+              {t("hero.subtitle")}
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button
                 size="lg"
-                className="inline-flex items-center justify-center gap-2 whitespace-nowrap text-lg font-semibold ring-offset-background transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 text-white hover:bg-[#7a7a6b] h-14 rounded-lg px-10 py-5 bg-[#9C9C93] shadow-xl hover:shadow-2xl transform hover:scale-105"
-                onClick={() => document.getElementById("inventory")?.scrollIntoView({ behavior: "smooth" })}
-                style={{
-                  minWidth: '200px',
-                  boxShadow: '0 10px 25px rgba(0,0,0,0.3)',
-                  backdropFilter: 'blur(10px)'
-                }}
+                className="bg-primary hover:bg-primary/90 text-white px-8 py-3 text-lg"
+                onClick={() => document.getElementById("cars")?.scrollIntoView({ behavior: "smooth" })}
               >
-                تصفح المخزون
+                {t("hero.viewCars")}
               </Button>
               <Button
                 variant="outline"
                 size="lg"
-                className="px-10 py-5 h-14 text-lg font-semibold border-3 border-white bg-white/10 text-white hover:bg-white hover:text-[#362f2b] transition-all duration-300 rounded-lg shadow-xl hover:shadow-2xl transform hover:scale-105 backdrop-blur-sm"
+                className="border-white text-white hover:bg-white hover:text-black px-8 py-3 text-lg"
                 onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
-                style={{
-                  minWidth: '200px',
-                  borderWidth: '3px',
-                  boxShadow: '0 10px 25px rgba(0,0,0,0.3)',
-                  backdropFilter: 'blur(10px)'
-                }}
               >
-                اتصل بنا الآن
+                {t("hero.contactUs")}
               </Button>
             </div>
           </div>
+        </div>
       </VideoBackground>
       {/* Stats Section */}
       <section className="py-16 bg-background">

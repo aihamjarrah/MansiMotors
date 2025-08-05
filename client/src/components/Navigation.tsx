@@ -66,23 +66,20 @@ export function Navigation() {
         <div 
           style={{
             position: 'relative',
-            height: '14rem',
+            height: '5rem',
             width: '100%'
           }}
         >
-          {/* Logo - Bottom Right, 4x Original Size (16rem) */}
+          {/* Logo - Standard Size in Top Left */}
           <div 
             style={{
               position: 'absolute',
-              bottom: '1rem',
-              right: '2rem',
-              width: '18rem',
-              height: '18rem',
+              top: '0.5rem',
+              left: '1rem',
+              height: '4rem',
               display: 'flex',
               alignItems: 'center',
-              justifyContent: 'flex-end',
               transition: 'transform 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
-              flexShrink: 0,
               zIndex: 10
             }}
             onMouseEnter={(e) => {
@@ -92,26 +89,26 @@ export function Navigation() {
               e.currentTarget.style.transform = 'scale(1)';
             }}
           >
-            <img
-              src={logoImage}
-              alt="المنسي اخوان لتجارة السيارات"
+            <img 
+              src={logoImage} 
+              alt="المنسي اخوان لتجارة السيارات" 
               style={{
-                width: '16rem',
-                height: '16rem',
+                height: '3rem',
+                width: 'auto',
                 objectFit: 'contain',
-                filter: 'drop-shadow(0 6px 16px rgba(0, 0, 0, 0.5))',
+                filter: 'drop-shadow(0 2px 8px rgba(0, 0, 0, 0.3))',
                 transition: 'filter 0.3s ease'
               }}
-              className="mt-[0px] mb-[0px] pl-[-7px] pr-[-7px] pt-[0px] pb-[0px] ml-[260px] mr-[260px]" />
+            />
           </div>
 
-          {/* Desktop Navigation - Top Left */}
+          {/* Desktop Navigation - Top Right */}
           <nav 
             className="hidden md:block"
             style={{
               position: 'absolute',
-              top: '2rem',
-              left: '2rem',
+              top: '1rem',
+              right: '2rem',
               zIndex: 10
             }}
           >
@@ -179,13 +176,13 @@ export function Navigation() {
 
 
 
-          {/* Mobile Menu - Top Left */}
+          {/* Mobile Menu - Top Right */}
           <div 
             className="md:hidden"
             style={{
               position: 'absolute',
-              left: '2rem',
-              top: '2rem',
+              right: '2rem',
+              top: '1rem',
               zIndex: 10
             }}
           >
