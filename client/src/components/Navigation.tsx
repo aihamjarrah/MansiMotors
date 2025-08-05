@@ -45,62 +45,28 @@ export function Navigation() {
         : 'bg-transparent'
     }`} dir="rtl">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pl-[9px] pr-[9px] pt-[0px] pb-[0px]">
-        <div className="relative w-full h-20">
-          {/* Logo - Top Right */}
-          <div className="absolute top-2 right-4">
-            <div className="w-24 h-16 flex items-center justify-center">
-              <img 
-                src={logoImage} 
-                alt="المنسي اخوان لتجارة السيارات" 
-                className="w-16 h-16 object-contain drop-shadow-lg"
-              />
-            </div>
-          </div>
+        <div className="flex justify-end items-center h-20 gap-8">
+          {/* Desktop Navigation - All aligned to the right */}
+          <div className="hidden md:flex items-center gap-8">
+            {navigationItems.map((item) => (
+              <button
+                key={item.href}
+                onClick={() => scrollToSection(item.href)}
+                className={`transition-colors font-medium ${
+                  isScrolled 
+                    ? 'text-gray-800 hover:text-[#9C9C93]' 
+                    : 'text-white hover:text-[#9C9C93]'
+                }`}
+              >
+                {language === "ar" ? item.label : item.labelEn}
+              </button>
+            ))}
 
-          {/* Desktop Navigation - Floating across the page */}
-          <div className="hidden md:block">
-            {/* Home Link - Top Left */}
-            <button
-              onClick={() => scrollToSection("#home")}
-              className={`absolute top-4 left-8 transition-all font-medium px-4 py-2 rounded-full ${
-                isScrolled 
-                  ? 'text-gray-800 hover:text-[#9C9C93] hover:bg-gray-100' 
-                  : 'text-white hover:text-[#9C9C93] hover:bg-white/10'
-              }`}
-            >
-              {language === "ar" ? "الرئيسية" : "Home"}
-            </button>
-
-            {/* Inventory Link - Top Center Left */}
-            <button
-              onClick={() => scrollToSection("#inventory")}
-              className={`absolute top-4 left-40 transition-all font-medium px-4 py-2 rounded-full ${
-                isScrolled 
-                  ? 'text-gray-800 hover:text-[#9C9C93] hover:bg-gray-100' 
-                  : 'text-white hover:text-[#9C9C93] hover:bg-white/10'
-              }`}
-            >
-              {language === "ar" ? "المخزون" : "Inventory"}
-            </button>
-
-            {/* Contact Link - Top Center Right */}
-            <button
-              onClick={() => scrollToSection("#contact")}
-              className={`absolute top-4 right-40 transition-all font-medium px-4 py-2 rounded-full ${
-                isScrolled 
-                  ? 'text-gray-800 hover:text-[#9C9C93] hover:bg-gray-100' 
-                  : 'text-white hover:text-[#9C9C93] hover:bg-white/10'
-              }`}
-            >
-              {language === "ar" ? "اتصل بنا" : "Contact"}
-            </button>
-
-            {/* Language Toggle - Bottom Center */}
             <Button
               variant="outline"
               size="sm"
               onClick={toggleLanguage}
-              className={`absolute bottom-2 left-1/2 transform -translate-x-1/2 transition-all ${
+              className={`transition-all ${
                 isScrolled 
                   ? 'bg-transparent border-gray-600 text-gray-800 hover:bg-gray-800 hover:text-white' 
                   : 'bg-transparent border-white text-white hover:bg-white hover:text-black'
@@ -110,10 +76,21 @@ export function Navigation() {
             </Button>
           </div>
 
+          {/* Logo - Far Right */}
+          <div className="flex items-center">
+            <div className="w-24 h-24 flex items-center justify-center">
+              <img 
+                src={logoImage} 
+                alt="المنسي اخوان لتجارة السيارات" 
+                className="w-20 h-20 object-contain drop-shadow-lg"
+              />
+            </div>
+          </div>
+
           {/* Mobile Menu */}
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
             <SheetTrigger asChild>
-              <Button variant="ghost" size="sm" className={`md:hidden absolute top-4 left-4 transition-colors ${
+              <Button variant="ghost" size="sm" className={`md:hidden transition-colors ${
                 isScrolled 
                   ? 'text-gray-800 hover:bg-gray-200' 
                   : 'text-white hover:bg-white/20'
