@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Menu } from "lucide-react";
@@ -13,11 +13,22 @@ const navigationItems = [
 export function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
   const [language, setLanguage] = useState<"ar" | "en">("ar");
+  const [isScrolled, setIsScrolled] = useState(false);
 
   const toggleLanguage = () => {
     setLanguage(language === "ar" ? "en" : "ar");
     // In a real app, this would trigger a language change context
   };
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const heroHeight = window.innerHeight;
+      setIsScrolled(window.scrollY > heroHeight * 0.8);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   const scrollToSection = (href: string) => {
     const element = document.querySelector(href);
@@ -28,7 +39,11 @@ export function Navigation() {
   };
 
   return (
-    <nav className="fixed top-0 w-full z-50" dir="rtl">
+    <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${
+      isScrolled 
+        ? 'bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-200' 
+        : 'bg-transparent'
+    }`} dir="rtl">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pl-[9px] pr-[9px] pt-[0px] pb-[0px]">
         <div className="flex justify-between items-center h-20">
           {/* Desktop Navigation */}
@@ -37,7 +52,11 @@ export function Navigation() {
               <button
                 key={item.href}
                 onClick={() => scrollToSection(item.href)}
-                className="text-white hover:text-[#9C9C93] transition-colors font-medium"
+                className={`transition-colors font-medium ${
+                  isScrolled 
+                    ? 'text-gray-800 hover:text-[#9C9C93]' 
+                    : 'text-white hover:text-[#9C9C93]'
+                }`}
               >
                 {language === "ar" ? item.label : item.labelEn}
               </button>
@@ -47,7 +66,11 @@ export function Navigation() {
               variant="outline"
               size="sm"
               onClick={toggleLanguage}
-              className="ml-4 bg-transparent border-white text-white hover:bg-white hover:text-black"
+              className={`ml-4 transition-all ${
+                isScrolled 
+                  ? 'bg-transparent border-gray-600 text-gray-800 hover:bg-gray-800 hover:text-white' 
+                  : 'bg-transparent border-white text-white hover:bg-white hover:text-black'
+              }`}
             >
               {language === "ar" ? "English" : "العربية"}
             </Button>
@@ -67,7 +90,11 @@ export function Navigation() {
           {/* Mobile Menu */}
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
             <SheetTrigger asChild>
-              <Button variant="ghost" size="sm" className="md:hidden text-white hover:bg-white/20">
+              <Button variant="ghost" size="sm" className={`md:hidden transition-colors ${
+                isScrolled 
+                  ? 'text-gray-800 hover:bg-gray-200' 
+                  : 'text-white hover:bg-white/20'
+              }`}>
                 <Menu className="w-5 h-5" />
               </Button>
             </SheetTrigger>
