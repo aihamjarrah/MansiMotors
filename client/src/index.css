@@ -297,6 +297,25 @@
     }
   }
 
+  /* Typewriter effect animations */
+  @keyframes typewriter {
+    0% {
+      width: 0;
+    }
+    100% {
+      width: 100%;
+    }
+  }
+
+  @keyframes blink-caret {
+    0%, 50% {
+      border-color: rgba(156, 156, 147, 0.8);
+    }
+    51%, 100% {
+      border-color: transparent;
+    }
+  }
+
   /* Print styles */
   @media print {
     .no-print {

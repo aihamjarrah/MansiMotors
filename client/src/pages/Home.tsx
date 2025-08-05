@@ -161,32 +161,43 @@ export default function Home() {
             margin: '0 auto'
           }}
         >
-          {/* Left Column - Content */}
+          {/* Left Column - Empty space for video focus */}
+          <div className="hidden lg:block">
+            {/* Space for video background to be visible */}
+          </div>
+
+          {/* Right Column - Content */}
           <div style={{
             display: 'flex',
             flexDirection: 'column',
             alignItems: 'flex-start',
             justifyContent: 'center',
             gap: '3rem',
-            paddingLeft: '2rem',
-            textAlign: 'left'
+            paddingRight: '2rem',
+            textAlign: 'right'
           }}>
-            {/* Subtitle with Video-Compatible Effects */}
+            {/* Subtitle with Typewriter Effect */}
             <p 
-              className="text-2xl md:text-4xl lg:text-5xl font-light tracking-widest uppercase professional-text text-shadow-lg transform transition-all duration-700 hover:scale-110 text-[#9C9C93] animate-pulse" 
+              className="text-2xl md:text-4xl lg:text-5xl font-light tracking-widest uppercase professional-text text-shadow-lg text-[#9C9C93]" 
               style={{
                 fontFamily: 'Inter, sans-serif',
                 letterSpacing: '0.25em',
                 fontWeight: '300',
                 marginBottom: '0',
-                textAlign: 'left',
+                textAlign: 'right',
+                direction: 'ltr',
                 textShadow: '0 0 20px rgba(156, 156, 147, 0.5), 0 0 40px rgba(156, 156, 147, 0.3), 0 0 60px rgba(156, 156, 147, 0.2)',
                 background: 'linear-gradient(45deg, #9C9C93, #EFEDEB, #9C9C93, #EFEDEB)',
                 backgroundSize: '400% 400%',
                 backgroundClip: 'text',
                 WebkitBackgroundClip: 'text',
                 WebkitTextFillColor: 'transparent',
-                animation: 'gradient-shift 4s ease-in-out infinite, glow-pulse 3s ease-in-out infinite alternate'
+                animation: 'typewriter 4s steps(26) 1s 1 normal both, blink-caret 1s step-end infinite',
+                borderRight: '3px solid rgba(156, 156, 147, 0.8)',
+                whiteSpace: 'nowrap',
+                overflow: 'hidden',
+                width: 'fit-content',
+                maxWidth: '100%'
               }}
             >
               Al-Mansi Brothers Car Trading
@@ -196,7 +207,8 @@ export default function Home() {
             <div 
               className="flex flex-col gap-4"
               style={{
-                alignItems: 'flex-start'
+                alignItems: 'flex-end',
+                width: '100%'
               }}
             >
               <Button
@@ -228,14 +240,7 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Right Column - Empty space for video focus */}
-          <div style={{
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center'
-          }}>
-            {/* Space for video background to be visible */}
-          </div>
+
         </div>
       </VideoBackground>
       {/* Stats Section */}
