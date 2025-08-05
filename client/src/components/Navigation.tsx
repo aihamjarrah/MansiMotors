@@ -63,65 +63,54 @@ export function Navigation() {
       >
         <div 
           style={{
-            display: 'grid',
-            gridTemplateColumns: 'auto 1fr',
-            alignItems: 'center',
-            height: '8rem',
-            width: '100%',
-            gap: '4rem'
+            position: 'relative',
+            height: '14rem',
+            width: '100%'
           }}
         >
-          {/* Logo and Main Header - Professional Left Alignment */}
+          {/* Logo - Top Left, 4x Original Size (16rem) */}
           <div 
             style={{
-              gridColumn: '1',
-              justifySelf: 'start',
+              position: 'absolute',
+              top: '1rem',
+              left: '2rem',
+              width: '18rem',
+              height: '18rem',
               display: 'flex',
               alignItems: 'center',
-              height: '100%',
-              gap: '2.5rem'
+              justifyContent: 'flex-start',
+              transition: 'transform 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
+              flexShrink: 0,
+              zIndex: 10
+            }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.transform = 'scale(1.05)';
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.transform = 'scale(1)';
             }}
           >
-            {/* Logo - 2x Bigger */}
-            <div 
+            <img 
+              src={logoImage} 
+              alt="المنسي اخوان لتجارة السيارات" 
               style={{
-                width: '10rem',
-                height: '10rem',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                transition: 'transform 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
-                flexShrink: 0
+                width: '16rem',
+                height: '16rem',
+                objectFit: 'contain',
+                filter: 'drop-shadow(0 6px 16px rgba(0, 0, 0, 0.5))',
+                transition: 'filter 0.3s ease'
               }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.transform = 'scale(1.05)';
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.transform = 'scale(1)';
-              }}
-            >
-              <img 
-                src={logoImage} 
-                alt="المنسي اخوان لتجارة السيارات" 
-                style={{
-                  width: '8rem',
-                  height: '8rem',
-                  objectFit: 'contain',
-                  filter: 'drop-shadow(0 4px 12px rgba(0, 0, 0, 0.4))',
-                  transition: 'filter 0.3s ease'
-                }}
-              />
-            </div>
-
-
+            />
           </div>
 
-          {/* Desktop Navigation - Professional Grid Layout */}
+          {/* Desktop Navigation - Top Right */}
           <nav 
             className="hidden md:block"
             style={{
-              gridColumn: '2',
-              justifySelf: 'end'
+              position: 'absolute',
+              top: '2rem',
+              right: '2rem',
+              zIndex: 10
             }}
           >
             <ul 
@@ -188,14 +177,14 @@ export function Navigation() {
 
 
 
-          {/* Mobile Menu - Professional Layout */}
+          {/* Mobile Menu - Top Right */}
           <div 
             className="md:hidden"
             style={{
               position: 'absolute',
-              left: '2rem',
-              top: '50%',
-              transform: 'translateY(-50%)'
+              right: '2rem',
+              top: '2rem',
+              zIndex: 10
             }}
           >
             <Sheet open={isOpen} onOpenChange={setIsOpen}>
