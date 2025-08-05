@@ -45,8 +45,8 @@ export function Navigation() {
         : 'bg-transparent'
     }`} dir="rtl">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pl-[9px] pr-[9px] pt-[0px] pb-[0px]">
-        <div className="flex justify-end items-center h-20 gap-8">
-          {/* Desktop Navigation - All aligned to the right */}
+        <div className="flex justify-between items-center h-20">
+          {/* Desktop Navigation - Aligned to the left */}
           <div className="hidden md:flex items-center gap-8">
             {navigationItems.map((item) => (
               <button
