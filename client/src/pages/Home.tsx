@@ -153,40 +153,116 @@ export default function Home() {
       <Navigation />
       {/* Hero Section */}
       <VideoBackground>
-        <div id="home" className="text-center text-white px-4 max-w-4xl mx-auto">
-          <h1 className="text-5xl md:text-7xl font-black mb-6 leading-tight tracking-tight text-white" style={{ 
-            fontFamily: 'Scheherazade New, serif',
-            textShadow: '3px 3px 6px rgba(0,0,0,0.7), 1px 1px 3px rgba(0,0,0,0.5)',
-            letterSpacing: '0.02em'
+        <div 
+          id="home" 
+          className="text-center text-white px-6 lg:px-8"
+          style={{
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            justifyContent: 'center',
+            minHeight: '80vh',
+            maxWidth: '90vw',
+            margin: '0 auto',
+            textAlign: 'center'
+          }}
+        >
+          <div style={{
+            display: 'grid',
+            gridTemplateRows: 'auto auto auto auto',
+            gap: '2rem',
+            alignItems: 'center',
+            justifyItems: 'center',
+            width: '100%',
+            maxWidth: '1200px'
           }}>
-            المنسي اخوان لتجارة السيارات
-          </h1>
-          <p className="text-xl md:text-3xl mb-8 font-light tracking-widest uppercase professional-text text-shadow-lg transform transition-all duration-300 hover:scale-105 text-[#9C9C93]" style={{
-            fontFamily: 'Inter, sans-serif',
-            letterSpacing: '0.15em'
-          }}>
-            Al-Mansi Brothers Car Trading
-          </p>
-          <p className="text-lg md:text-xl mb-16 max-w-2xl mx-auto text-gray-100 professional-text">
-            خبرة تمتد لعقود في تجارة السيارات الفاخرة والموثوقة
-          </p>
+            {/* Main Title */}
+            <h1 
+              className="text-5xl md:text-7xl lg:text-8xl font-black leading-none tracking-tight text-white" 
+              style={{ 
+                fontFamily: 'Scheherazade New, serif',
+                textShadow: '4px 4px 8px rgba(0,0,0,0.8), 2px 2px 4px rgba(0,0,0,0.6)',
+                letterSpacing: '0.02em',
+                gridRow: '1',
+                alignSelf: 'center',
+                lineHeight: '1.1',
+                marginBottom: '0'
+              }}
+            >
+              المنسي اخوان لتجارة السيارات
+            </h1>
 
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button
-              size="lg"
-              className="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 text-primary-foreground hover:bg-primary/90 h-11 rounded-md px-8 py-4 bg-[#9C9C93]"
-              onClick={() => document.getElementById("inventory")?.scrollIntoView({ behavior: "smooth" })}
+            {/* Subtitle */}
+            <p 
+              className="text-xl md:text-3xl lg:text-4xl font-light tracking-widest uppercase professional-text text-shadow-lg transform transition-all duration-500 hover:scale-105 text-[#9C9C93]" 
+              style={{
+                fontFamily: 'Inter, sans-serif',
+                letterSpacing: '0.2em',
+                gridRow: '2',
+                alignSelf: 'center',
+                fontWeight: '300',
+                marginBottom: '0'
+              }}
             >
-              تصفح المخزون
-            </Button>
-            <Button
-              variant="outline"
-              size="lg"
-              className="px-8 py-4 border-2 border-white bg-white text-[#362f2b] hover:bg-[#362f2b] hover:text-white"
-              onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
+              Al-Mansi Brothers Car Trading
+            </p>
+
+            {/* Description */}
+            <p 
+              className="text-lg md:text-xl lg:text-2xl text-gray-100 professional-text" 
+              style={{
+                gridRow: '3',
+                alignSelf: 'center',
+                maxWidth: '800px',
+                lineHeight: '1.6',
+                fontWeight: '400',
+                textShadow: '2px 2px 4px rgba(0,0,0,0.5)',
+                marginBottom: '0'
+              }}
             >
-              اتصل بنا الآن
-            </Button>
+              خبرة تمتد لعقود في تجارة السيارات الفاخرة والموثوقة
+            </p>
+
+            {/* Buttons */}
+            <div 
+              className="flex flex-col sm:flex-row gap-6 justify-center"
+              style={{
+                gridRow: '4',
+                alignSelf: 'center',
+                width: '100%',
+                maxWidth: '600px',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center'
+              }}
+            >
+              <Button
+                size="lg"
+                className="inline-flex items-center justify-center gap-2 whitespace-nowrap text-lg font-semibold ring-offset-background transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 text-white hover:bg-[#7a7a6b] h-14 rounded-lg px-10 py-5 bg-[#9C9C93] shadow-xl hover:shadow-2xl transform hover:scale-105"
+                onClick={() => document.getElementById("inventory")?.scrollIntoView({ behavior: "smooth" })}
+                style={{
+                  minWidth: '200px',
+                  boxShadow: '0 10px 25px rgba(0,0,0,0.3)',
+                  backdropFilter: 'blur(10px)'
+                }}
+              >
+                تصفح المخزون
+              </Button>
+              <Button
+                variant="outline"
+                size="lg"
+                className="px-10 py-5 h-14 text-lg font-semibold border-3 border-white bg-white/10 text-white hover:bg-white hover:text-[#362f2b] transition-all duration-300 rounded-lg shadow-xl hover:shadow-2xl transform hover:scale-105 backdrop-blur-sm"
+                onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
+                style={{
+                  minWidth: '200px',
+                  borderWidth: '3px',
+                  boxShadow: '0 10px 25px rgba(0,0,0,0.3)',
+                  backdropFilter: 'blur(10px)'
+                }}
+              >
+                اتصل بنا الآن
+              </Button>
+            </div>
           </div>
         </div>
       </VideoBackground>
