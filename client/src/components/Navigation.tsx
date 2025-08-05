@@ -12,10 +12,7 @@ export function Navigation() {
   const [isVisible, setIsVisible] = useState(true);
 
   const navigationItems = [
-    { href: "#home", label: t("nav.home") },
     { href: "#cars", label: t("nav.cars") },
-    { href: "#about", label: t("nav.about") },
-    { href: "#services", label: t("nav.services") },
     { href: "#contact", label: t("nav.contact") },
   ];
 
@@ -152,25 +149,7 @@ export function Navigation() {
                   </button>
                 </li>
               ))}
-              <li style={{ margin: 0 }}>
-                <Button
-                  variant="outline"
-                  size="sm"
-                  onClick={toggleLanguage}
-                  className="transition-all bg-transparent border-white text-white hover:bg-white hover:text-black"
-                  style={{
-                    borderRadius: '0.5rem',
-                    padding: '0.5rem 1rem',
-                    fontSize: '0.9rem',
-                    fontWeight: '500',
-                    borderWidth: '2px',
-                    backdropFilter: 'blur(5px)',
-                    transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)'
-                  }}
-                >
-                  {language === "ar" ? "English" : "العربية"}
-                </Button>
-              </li>
+
             </ul>
           </nav>
 
@@ -213,13 +192,7 @@ export function Navigation() {
                       {item.label}
                     </button>
                   ))}
-                  <Button
-                    variant="default"
-                    onClick={toggleLanguage}
-                    className="mt-4"
-                  >
-                    {language === "ar" ? "English" : "العربية"}
-                  </Button>
+
                 </div>
               </SheetContent>
             </Sheet>
