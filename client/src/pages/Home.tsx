@@ -169,7 +169,7 @@ export default function Home() {
         >
           <div style={{
             display: 'grid',
-            gridTemplateRows: 'auto auto auto auto',
+            gridTemplateRows: 'auto auto auto',
             gap: '2rem',
             alignItems: 'center',
             justifyItems: 'center',
@@ -207,27 +207,11 @@ export default function Home() {
               Al-Mansi Brothers Car Trading
             </p>
 
-            {/* Description */}
-            <p 
-              className="text-lg md:text-xl lg:text-2xl text-gray-100 professional-text" 
-              style={{
-                gridRow: '3',
-                alignSelf: 'center',
-                maxWidth: '800px',
-                lineHeight: '1.6',
-                fontWeight: '400',
-                textShadow: '2px 2px 4px rgba(0,0,0,0.5)',
-                marginBottom: '0'
-              }}
-            >
-              خبرة تمتد لعقود في تجارة السيارات الفاخرة والموثوقة
-            </p>
-
             {/* Buttons */}
             <div 
               className="flex flex-col sm:flex-row gap-6 justify-center"
               style={{
-                gridRow: '4',
+                gridRow: '3',
                 alignSelf: 'center',
                 width: '100%',
                 maxWidth: '600px',
