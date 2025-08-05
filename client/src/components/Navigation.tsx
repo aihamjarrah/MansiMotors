@@ -33,11 +33,11 @@ export function Navigation() {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <div className="flex items-center">
-            <div className="w-16 h-16 flex items-center justify-center">
+            <div className="w-20 h-20 flex items-center justify-center">
               <img 
                 src={logoImage} 
                 alt="المنسي اخوان لتجارة السيارات" 
-                className="w-14 h-14 object-contain"
+                className="w-18 h-18 object-contain"
               />
             </div>
           </div>
