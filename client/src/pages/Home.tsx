@@ -176,32 +176,7 @@ export default function Home() {
             paddingRight: '2rem',
             textAlign: 'right'
           }}>
-            {/* Subtitle with Typewriter Effect */}
-            <p 
-              className="text-2xl md:text-4xl lg:text-5xl font-light tracking-widest uppercase professional-text text-shadow-lg text-[#9C9C93]" 
-              style={{
-                fontFamily: 'Inter, sans-serif',
-                letterSpacing: '0.25em',
-                fontWeight: '300',
-                marginBottom: '0',
-                textAlign: 'right',
-                direction: 'ltr',
-                textShadow: '0 0 20px rgba(156, 156, 147, 0.5), 0 0 40px rgba(156, 156, 147, 0.3), 0 0 60px rgba(156, 156, 147, 0.2)',
-                background: 'linear-gradient(45deg, #9C9C93, #EFEDEB, #9C9C93, #EFEDEB)',
-                backgroundSize: '400% 400%',
-                backgroundClip: 'text',
-                WebkitBackgroundClip: 'text',
-                WebkitTextFillColor: 'transparent',
-                animation: 'typewriter 4s steps(26) 1s 1 normal both, blink-caret 1s step-end infinite',
-                borderRight: '3px solid rgba(156, 156, 147, 0.8)',
-                whiteSpace: 'nowrap',
-                overflow: 'hidden',
-                width: 'fit-content',
-                maxWidth: '100%'
-              }}
-            >
-              Al-Mansi Brothers Car Trading
-            </p>
+
 
             {/* Buttons */}
             <div 
