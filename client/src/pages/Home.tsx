@@ -175,7 +175,7 @@ export default function Home() {
             width: '100%',
             maxWidth: '1200px'
           }}>
-            {/* Main Subtitle with Video-Compatible Effects */}
+            {/* Subtitle with Video-Compatible Effects */}
             <p 
               className="text-2xl md:text-4xl lg:text-5xl font-light tracking-widest uppercase professional-text text-shadow-lg transform transition-all duration-700 hover:scale-110 text-[#9C9C93] animate-pulse" 
               style={{
@@ -196,29 +196,6 @@ export default function Home() {
               }}
             >
               Al-Mansi Brothers Car Trading
-            </p>
-
-            {/* Secondary Subheader */}
-            <p 
-              className="text-lg md:text-xl lg:text-2xl font-medium tracking-wide professional-text text-shadow-md transform transition-all duration-500 hover:scale-105 text-[#EFEDEB]" 
-              style={{
-                fontFamily: 'Inter, sans-serif',
-                letterSpacing: '0.15em',
-                gridRow: '2',
-                alignSelf: 'start',
-                fontWeight: '400',
-                marginTop: '1rem',
-                textAlign: 'center',
-                textShadow: '0 0 15px rgba(239, 237, 235, 0.4), 0 0 30px rgba(239, 237, 235, 0.2)',
-                background: 'linear-gradient(45deg, #EFEDEB, #9C9C93, #EFEDEB)',
-                backgroundSize: '300% 300%',
-                backgroundClip: 'text',
-                WebkitBackgroundClip: 'text',
-                WebkitTextFillColor: 'transparent',
-                animation: 'gradient-shift 6s ease-in-out infinite, float-subtle 4s ease-in-out infinite'
-              }}
-            >
-              Your paragraph text
             </p>
 
             {/* Buttons */}
