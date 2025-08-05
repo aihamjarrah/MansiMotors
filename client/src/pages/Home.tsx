@@ -175,17 +175,24 @@ export default function Home() {
             width: '100%',
             maxWidth: '1200px'
           }}>
-            {/* Subtitle */}
+            {/* Subtitle with Video-Compatible Effects */}
             <p 
-              className="text-2xl md:text-4xl lg:text-5xl font-light tracking-widest uppercase professional-text text-shadow-lg transform transition-all duration-500 hover:scale-105 text-[#9C9C93]" 
+              className="text-2xl md:text-4xl lg:text-5xl font-light tracking-widest uppercase professional-text text-shadow-lg transform transition-all duration-700 hover:scale-110 text-[#9C9C93] animate-pulse" 
               style={{
                 fontFamily: 'Inter, sans-serif',
-                letterSpacing: '0.2em',
+                letterSpacing: '0.25em',
                 gridRow: '1',
                 alignSelf: 'center',
                 fontWeight: '300',
                 marginBottom: '0',
-                textAlign: 'center'
+                textAlign: 'center',
+                textShadow: '0 0 20px rgba(156, 156, 147, 0.5), 0 0 40px rgba(156, 156, 147, 0.3), 0 0 60px rgba(156, 156, 147, 0.2)',
+                background: 'linear-gradient(45deg, #9C9C93, #EFEDEB, #9C9C93, #EFEDEB)',
+                backgroundSize: '400% 400%',
+                backgroundClip: 'text',
+                WebkitBackgroundClip: 'text',
+                WebkitTextFillColor: 'transparent',
+                animation: 'gradient-shift 4s ease-in-out infinite, glow-pulse 3s ease-in-out infinite alternate'
               }}
             >
               Al-Mansi Brothers Car Trading
