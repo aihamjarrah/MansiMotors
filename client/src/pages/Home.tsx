@@ -154,36 +154,25 @@ export default function Home() {
       <VideoBackground>
         <div 
           id="home" 
-          className="text-white px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 items-center gap-8 lg:gap-16"
+          className="text-white px-6 lg:px-8"
           style={{
             minHeight: '80vh',
             maxWidth: '90vw',
-            margin: '0 auto'
-          }}
-        >
-          {/* Left Column - Empty space for video focus */}
-          <div className="hidden lg:block">
-            {/* Space for video background to be visible */}
-          </div>
-
-          {/* Right Column - Content */}
-          <div style={{
+            margin: '0 auto',
             display: 'flex',
             flexDirection: 'column',
-            alignItems: 'flex-start',
-            justifyContent: 'center',
-            gap: '3rem',
-            paddingRight: '2rem',
-            textAlign: 'right'
-          }}>
+            justifyContent: 'flex-end',
+            alignItems: 'center',
+            paddingBottom: '4rem'
+          }}
+        >
 
 
             {/* Buttons */}
             <div 
-              className="flex flex-col gap-4"
+              className="flex flex-row gap-6 justify-center"
               style={{
-                alignItems: 'flex-end',
-                width: '100%'
+                alignItems: 'center'
               }}
             >
               <Button
@@ -214,9 +203,6 @@ export default function Home() {
               </Button>
             </div>
           </div>
-
-
-        </div>
       </VideoBackground>
       {/* Stats Section */}
       <section className="py-16 bg-background">
