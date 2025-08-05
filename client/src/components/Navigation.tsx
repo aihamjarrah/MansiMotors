@@ -30,14 +30,14 @@ export function Navigation() {
   return (
     <nav className="fixed top-0 w-full z-50" dir="rtl">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pl-[9px] pr-[9px] pt-[0px] pb-[0px]">
-        <div className="flex justify-between items-center h-16">
+        <div className="flex justify-between items-center h-20">
           {/* Logo */}
           <div className="flex items-center">
-            <div className="w-20 h-20 flex items-center justify-center">
+            <div className="w-24 h-24 flex items-center justify-center">
               <img 
                 src={logoImage} 
                 alt="المنسي اخوان لتجارة السيارات" 
-                className="w-18 h-18 object-contain"
+                className="w-20 h-20 object-contain drop-shadow-lg"
               />
             </div>
           </div>
