@@ -113,21 +113,7 @@ export function Navigation() {
               />
             </div>
 
-            {/* Main Company Title - Hidden on mobile */}
-            <h1 
-              className="hidden lg:block text-white font-black tracking-tight"
-              style={{
-                fontFamily: 'Scheherazade New, serif',
-                fontSize: '2rem',
-                lineHeight: '1.1',
-                textShadow: '3px 3px 6px rgba(0,0,0,0.7), 1px 1px 3px rgba(0,0,0,0.5)',
-                letterSpacing: '0.02em',
-                marginBottom: '0',
-                whiteSpace: 'nowrap'
-              }}
-            >
-              المنسي اخوان لتجارة السيارات
-            </h1>
+
           </div>
 
           {/* Desktop Navigation - Professional Grid Layout */}
