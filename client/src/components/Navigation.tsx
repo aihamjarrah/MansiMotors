@@ -68,7 +68,7 @@ export function Navigation() {
             alignItems: 'center',
             height: '5rem',
             width: '100%',
-            gap: '2rem'
+            gap: '4rem'
           }}
         >
           {/* Desktop Navigation - Professional Grid Layout */}
@@ -83,7 +83,7 @@ export function Navigation() {
               style={{
                 display: 'flex',
                 alignItems: 'center',
-                gap: '2.5rem',
+                gap: '3rem',
                 listStyle: 'none',
                 margin: 0,
                 padding: 0
@@ -149,7 +149,7 @@ export function Navigation() {
               display: 'flex',
               alignItems: 'center',
               height: '100%',
-              gap: '1.5rem'
+              gap: '2.5rem'
             }}
           >
             {/* Main Company Title - Hidden on mobile */}
