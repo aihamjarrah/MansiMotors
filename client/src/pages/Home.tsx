@@ -154,26 +154,22 @@ export default function Home() {
       <VideoBackground>
         <div 
           id="home" 
-          className="text-center text-white px-6 lg:px-8"
+          className="text-white px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 items-center gap-8 lg:gap-16"
           style={{
-            display: 'flex',
-            flexDirection: 'column',
-            alignItems: 'center',
-            justifyContent: 'center',
             minHeight: '80vh',
             maxWidth: '90vw',
-            margin: '0 auto',
-            textAlign: 'center'
+            margin: '0 auto'
           }}
         >
+          {/* Left Column - Content */}
           <div style={{
-            display: 'grid',
-            gridTemplateRows: 'auto auto',
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'flex-start',
+            justifyContent: 'center',
             gap: '3rem',
-            alignItems: 'center',
-            justifyItems: 'center',
-            width: '100%',
-            maxWidth: '1200px'
+            paddingLeft: '2rem',
+            textAlign: 'left'
           }}>
             {/* Subtitle with Video-Compatible Effects */}
             <p 
@@ -181,11 +177,9 @@ export default function Home() {
               style={{
                 fontFamily: 'Inter, sans-serif',
                 letterSpacing: '0.25em',
-                gridRow: '1',
-                alignSelf: 'center',
                 fontWeight: '300',
                 marginBottom: '0',
-                textAlign: 'center',
+                textAlign: 'left',
                 textShadow: '0 0 20px rgba(156, 156, 147, 0.5), 0 0 40px rgba(156, 156, 147, 0.3), 0 0 60px rgba(156, 156, 147, 0.2)',
                 background: 'linear-gradient(45deg, #9C9C93, #EFEDEB, #9C9C93, #EFEDEB)',
                 backgroundSize: '400% 400%',
@@ -200,15 +194,9 @@ export default function Home() {
 
             {/* Buttons */}
             <div 
-              className="flex flex-col sm:flex-row gap-6 justify-center"
+              className="flex flex-col gap-4"
               style={{
-                gridRow: '2',
-                alignSelf: 'center',
-                width: '100%',
-                maxWidth: '600px',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center'
+                alignItems: 'flex-start'
               }}
             >
               <Button
@@ -238,6 +226,15 @@ export default function Home() {
                 اتصل بنا الآن
               </Button>
             </div>
+          </div>
+
+          {/* Right Column - Empty space for video focus */}
+          <div style={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center'
+          }}>
+            {/* Space for video background to be visible */}
           </div>
         </div>
       </VideoBackground>
